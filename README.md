@@ -1,2 +1,7 @@
-# covid-19-on-working-professionals-dataset-EDA
-This repository contains a notebook that contains all the EDA on the Dataset containing information on Covid-19 on working professionals.
+# **COVID-19 on Working Professionals**
+------------------------------------------------
+The dataset in question offers a detailed look into the effects of the COVID-19 pandemic on professional work patterns across various sectors, providing 10,000 unique data points that allow for in-depth analysis. Each row in the dataset corresponds to an individual and contains 15 columns detailing different aspects of how their professional life was affected by the pandemic. These columns include a variety of features that help assess the changes people experienced, including variables like increased work hours, the shift to remote work, variations in productivity, and stress levels, among others. By studying these elements, users can gain a well-rounded understanding of how the pandemic reshaped work environments.
+
+One of the dataset’s most notable aspects is the richness of its features. It includes both categorical and numerical attributes, providing a wide spectrum of data for analysis. For example, the column on "Increased Work Hours" could reflect whether professionals saw an increase in the number of hours they worked due to pandemic-related pressures. Similarly, the "Work from Home" feature captures whether or not individuals shifted to remote work, which became a significant adjustment for many. The dataset also records changes in productivity, offering a numerical measure of how performance shifted during the pandemic. Furthermore, the "Stress Levels" attribute provides insights into the mental health aspects of this dramatic shift in work life, which became a prevalent concern across industries.
+
+This repository is created for the Exploratory Data Analysis progress check for the above mentioned dataset.
